@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EduSmart AI — Black Neon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <img src="images/logo.png" alt="logo" class="logo" />
+    <ul class="nav-links">
+      <li><a href="#" id="home-link">Home</a></li>
+      <li><a href="#" id="summarize-link">Summarize PDF</a></li>
+      <li><a href="#" id="notes-link">Generate Notes</a></li>
+      <li><a href="#" id="quiz-link">Generate Quiz</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section id="home" class="panel active">
+      <h1>EduSmart AI</h1>
+      <p>Black + Neon theme. Upload a PDF, generate notes, or make quizzes.</p>
+      <div class="cards">
+        <div class="card" id="card-summarize">
+          <h3>PDF Summarizer</h3><p>Upload PDF → AI summary</p>
+        </div>
+        <div class="card" id="card-notes">
+          <h3>Notes</h3><p>Paste text → Structured notes</p>
+        </div>
+        <div class="card" id="card-quiz">
+          <h3>Quiz</h3><p>Generate MCQs from text</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="summarize" class="panel">
+      <h2>Summarize PDF</h2>
+      <input id="pdf-file" type="file" accept=".pdf" />
+      <select id="summary-level">
+        <option value="short">Short</option>
+        <option value="medium" selected>Medium</option>
+        <option value="detailed">Detailed</option>
+      </select>
+      <button id="summarize-btn">Generate Summary</button>
+      <pre id="summary-output" class="output"></pre>
+    </section>
+
+    <section id="notes" class="panel">
+      <h2>Generate Notes</h2>
+      <textarea id="notes-input" placeholder="Paste lecture text or paste PDF text here"></textarea>
+      <button id="notes-btn">Generate Notes</button>
+      <pre id="notes-output" class="output"></pre>
+    </section>
+
+    <section id="quiz" class="panel">
+      <h2>Generate Quiz</h2>
+      <textarea id="quiz-input" placeholder="Paste content to create MCQs"></textarea>
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium" selected>Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+      <button id="quiz-btn">Generate Quiz</button>
+      <pre id="quiz-output" class="output"></pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
